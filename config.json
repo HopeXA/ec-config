@@ -4,6 +4,7 @@
   "force_after": "",
   "blocked_versions": [],
   "update_url": "",
+  "website_url": "https://efootclones.oriaxen.com",
   "kill_switch": false,
   "maintenance": false,
   "message_ar": "",
@@ -16,16 +17,22 @@
   "video_url": "",
   "video_id": 0,
   "video_always": false,
+  "ad_cooldown_sec": 180,
   "config_url": "",
   "features": {
     "import": true,
     "create": true,
+    "report": true,
     "apps": true,
     "shortcut": true,
     "icon": true,
     "login": true,
     "backup": true,
     "restore": true,
-    "delete_account": true
+    "delete_account": true,
+    "ads": true,
+    "ads_banner": true,
+    "ads_interstitial": true,
+    "ad_test": true
   }
 }
