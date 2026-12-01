@@ -33,6 +33,6 @@
     "ads": true,
     "ads_banner": true,
     "ads_interstitial": true,
-    "ad_test": false
+    "ad_test": true
   }
 }
