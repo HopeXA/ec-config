@@ -1,8 +1,12 @@
 {
   "latest_version": 1,
+  "latest_version_name": "",
   "min_version": 1,
   "force_after": "",
   "blocked_versions": [],
+  "update_mode": "both",
+  "apk_url": "https://efootclones.oriaxen.com/eFootClones.apk",
+  "apk_sha256": "",
   "update_url": "",
   "website_url": "https://efootclones.oriaxen.com",
   "kill_switch": false,
@@ -18,6 +22,10 @@
   "video_id": 0,
   "video_always": false,
   "ad_cooldown_sec": 180,
+  "access_mode": "smartlink",
+  "access_smartlink_url": "https://asiafilm.org/4/8ee50dd95ae963157486f1b40a3954ee",
+  "access_steps": 5,
+  "access_days": 3,
   "config_url": "",
   "features": {
     "import": true,
@@ -33,6 +41,7 @@
     "ads": true,
     "ads_banner": true,
     "ads_interstitial": true,
-    "ad_test": false
+    "ad_test": false,
+    "access_gate": true
   }
 }
