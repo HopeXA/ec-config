@@ -10,7 +10,7 @@
   "update_url": "",
   "website_url": "https://efootclones.oriaxen.com",
   "kill_switch": false,
-  "maintenance": true,
+  "maintenance": false,
   "message_ar": "",
   "message_en": "",
   "banner_ar": "",
